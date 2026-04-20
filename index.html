@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>De website van Frank</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #dcdcdc;
+        }
+
+        header {
+            background: #008b23;
+            color: rgb(255, 0, 0);
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #000000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: #008b23;
+            background: ;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #000000;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #219150;
+        }
+
+        footer {
+            background: #000000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mijn Website</h1>
+    <p>Welkom op mijn eerste site 🚀</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Over mij</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Over mij</h2>
+        <p>Pas deze tekst aan naar jouw verhaal!</p>
+    </div>
+
+    <div class="card">
+        <h2>Mijn project</h2>
+        <p>Beschrijf hier wat je maakt of leuk vindt.</p>
+        <button onclick="klikMij()">Klik mij</button>
+    </div>
+    <div class="card">
+    <h2>Nieuw stuk</h2>
+    <p>Hier komt jouw tekst</p>
+    <button onclick="klikMij()">New button</button>
+</div>
+<a href="page2.html">
+    <button>Ga naar pagina 2</button>
+</a>
+</div>
+
+<footer>
+    <p>© 2026 Mijn Naam</p>
+</footer>
+
+<script>
+    function klikMij() {
+        alert("Deze knop heeft helaas nog geen funtie! 😄");
+    }
+</script>
+
+</body>
+</html>

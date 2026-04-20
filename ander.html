@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>ander</title>
+
+<style>
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 50px;
+    background: #6dd5ed;
+    border-radius: 100px 100px 0 0;
+    top: -25px;
+    left: 30px;
+}
+</style>
+
+<section class="hero">
+    <h1>Welkom op mijn homepage</h1>
+    <p>Strakke shapes, organische vibes 🌊</p>
+</section>
+
+<div class="card">
+        <h2>Over mij</h2>
+        <p>Hier kun je iets over jezelf vertellen.</p>
+    </div>
